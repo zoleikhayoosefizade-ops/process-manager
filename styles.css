@@ -1,0 +1,106 @@
+#title{
+      text-align: center;
+}
+div{
+      text-align: center;
+}
+#table{
+            text-align: center;
+
+}
+#chart{
+                  text-align: center;
+            }
+            #box{            text-align: center;
+}
+#result{
+                  text-align: center;
+
+}
+body{
+      background-color: rgb(67, 105, 67);
+}
+input{
+      margin-bottom: 20px;
+    background-color: rgb(4, 24, 2);  
+    padding: auto;
+    border:2px solid;
+    border-radius: 60px;
+    box-shadow: 0 0 9px rgb(3, 48, 10),0 0 9px rgb(4, 133, 15);
+transition: box-shadow 0.3 ease;
+    height: 30px;
+    outline: none;
+}
+input:focus{
+       background-color: rgb(5, 36, 2);  
+    padding: auto;
+    border:2px solid;
+    border-radius: 60px;
+    border-color: rgb(2, 26, 2);
+    box-shadow: 0 0 9px rgb(7, 66, 16),0 0 9px rgb(1, 245, 21);
+transition: box-shadow 0.3 ease;
+    height: 30px;
+
+}
+label{
+      color: antiquewhite;
+}
+.botn{
+      background-color: rgb(3, 48, 10);
+}
+
+.botn:focus {
+      background-color: rgb(3, 48, 10);
+     border-color: rgb(1, 65, 7);
+         outline: none;
+
+}
+.click{
+      background-color: rgb(50, 117, 43);  
+    padding: auto;
+    border:2px solid;
+    border-radius: 60px;
+    box-shadow: 0 0 9px rgb(3, 48, 10),0 0 9px rgb(4, 133, 15);
+transition: box-shadow 0.3 ease;
+    height: 30px;
+    outline: none;  
+}
+
+
+#gantt{
+align-items: center;
+gap: 4px;
+margin-top: 20px;
+}
+.gantt-block{
+      width: 50px;
+      height: 50px;
+    background: linear-gradient(135deg, rgb(3, 48, 10) ,rgb(3, 48, 10));
+      color: white;
+      font-weight:bold ;
+      text-align: center;
+      line-height: 50px;
+      border-radius: 6px;
+          font-size: 15px;
+    margin-right: 4px;
+    padding: 1px;
+
+}
+
+
+#ganttChart {
+    display: flex;
+    margin-top: 50px;
+    height: 100px;
+    width: 1000px;
+}
+
+#btn {
+text-align: center;
+margin-bottom: auto;
+}
+
+#botno{
+           background-color: rgb(3, 48, 10);
+           border-color: rgb(1, 65, 7);
+}
